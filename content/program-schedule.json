@@ -16,7 +16,8 @@
       "ticketUrl": "",
       "ticketStatus": "soon",
       "detailUrl": "",
-      "featured": true
+      "featured": true,
+      "description_en": "The next edition of Festival Film Jelek. Official dates, venue and tickets will be announced."
     },
     {
       "id": "ffj-vol2",
@@ -33,7 +34,9 @@
       "ticketUrl": "",
       "ticketStatus": "closed",
       "detailUrl": "/program/vol2/",
-      "featured": false
+      "featured": false,
+      "description_en": "The complete FFJ Vol. 2 archive: daily schedule, six screening programs, film lists, talks and awards with acceptance speech videos.",
+      "time_en": "14:00–21:00 WIB (festival operating hours, not individual session times)"
     },
     {
       "id": "ffj-bertamasya",
@@ -50,7 +53,9 @@
       "ticketUrl": "",
       "ticketStatus": "closed",
       "detailUrl": "/archive/",
-      "featured": false
+      "featured": false,
+      "description_en": "A series of FFJ roadshows and collaborative screenings in 2026. Session details may be added once confirmed.",
+      "city_en": "Various cities"
     }
   ]
 }

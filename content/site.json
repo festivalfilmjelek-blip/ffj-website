@@ -16,17 +16,20 @@
     {
       "title": "Film Screenings",
       "description": "Program pemutaran film — jadwal akan diumumkan.",
-      "date": "TBA"
+      "date": "TBA",
+      "description_en": "Film screenings — schedule to be announced."
     },
     {
       "title": "FFJ Talks",
       "description": "Diskusi dan percakapan seputar sinema.",
-      "date": "TBA"
+      "date": "TBA",
+      "description_en": "Discussions and conversations about cinema."
     },
     {
       "title": "Special Programs",
       "description": "Eksperimen, kolaborasi, dan kejutan.",
-      "date": "TBA"
+      "date": "TBA",
+      "description_en": "Experiments, collaborations and surprises."
     }
   ],
   "archives": [
@@ -48,21 +51,24 @@
         "assets/ffj-vol2/EWP08737.webp",
         "assets/ffj-vol2/IMG_4914.webp",
         "assets/ffj-vol2/IMG_5124.webp"
-      ]
+      ],
+      "description_en": "Festival Film Jelek Vol. 2 took place at Komunitas Utan Kayu, Jakarta, featuring screenings, discussions, an exhibition and encounters between filmmakers and audiences. More than 1,150 visitors celebrated the courage to create without fear of being bad."
     },
     {
       "id": "ffj-vol1",
       "title": "FFJ VOL. 01",
       "date": "",
       "description": "Edisi perdana Festival Film Jelek. Dokumentasi dan arsip program segera hadir.",
-      "images": []
+      "images": [],
+      "description_en": "The first edition of Festival Film Jelek. Documentation and program archives are coming soon."
     },
     {
       "id": "ffj-bertamasya",
       "title": "FFJ BERTAMASYA",
       "date": "2026",
       "description": "Festival Film Jelek bertamasya ke berbagai kota, membawa film-film pilihan dan mempertemukan komunitas sinema melalui pemutaran dan diskusi.",
-      "images": []
+      "images": [],
+      "description_en": "Festival Film Jelek travels to different cities, bringing selected films and connecting cinema communities through screenings and discussions."
     }
   ],
   "updates": [
@@ -70,7 +76,8 @@
       "title": "FFJ 2027 — Coming Soon",
       "date": "2026-11-10",
       "description": "Informasi resmi mengenai Festival Film Jelek 2027 akan diumumkan melalui kanal festival.",
-      "url": ""
+      "url": "",
+      "description_en": "Official information about Festival Film Jelek 2027 will be announced through the festival’s channels."
     }
   ],
   "press": [
@@ -80,7 +87,9 @@
       "media": "DW INDONESIA",
       "title": "Festival Film Jelek: Ruang Alternatif bagi Sineas Pemula",
       "description": "Liputan mengenai Festival Film Jelek sebagai ruang alternatif bagi sineas pemula.",
-      "url": "https://www.dw.com/id/festival-film-jelek-ruang-alternatif-bagi-sineas-pemula/a-76587248"
+      "url": "https://www.dw.com/id/festival-film-jelek-ruang-alternatif-bagi-sineas-pemula/a-76587248",
+      "description_en": "Coverage of Festival Film Jelek as an alternative space for emerging filmmakers.",
+      "title_en": "Festival Film Jelek: An Alternative Space for Emerging Filmmakers"
     },
     {
       "date": "13 APR 2026",
@@ -88,7 +97,9 @@
       "media": "ULTIMAGZ",
       "title": "Festival Film Jelek Menggelar Volume 2",
       "description": "Liputan mengenai penyelenggaraan Festival Film Jelek Volume 2.",
-      "url": "https://ultimagz.com/hiburan/festival-film-jelek-menggelar-volume-2/"
+      "url": "https://ultimagz.com/hiburan/festival-film-jelek-menggelar-volume-2/",
+      "description_en": "Coverage of the second edition of Festival Film Jelek.",
+      "title_en": "Festival Film Jelek Holds Its Second Edition"
     },
     {
       "date": "18 APR 2026",
@@ -96,7 +107,9 @@
       "media": "INFOSCREENING",
       "title": "Festival Film Jelek Volume 2 Diselenggarakan Mei 2026",
       "description": "Informasi mengenai penyelenggaraan FFJ Volume 2.",
-      "url": "https://infoscreening.id/festival-film-jelek-volume-2-diselenggarakan-mei-2026/"
+      "url": "https://infoscreening.id/festival-film-jelek-volume-2-diselenggarakan-mei-2026/",
+      "description_en": "Information about the second edition of FFJ.",
+      "title_en": "Festival Film Jelek Vol. 2 to Take Place in May 2026"
     },
     {
       "date": "2 MEI 2026",
@@ -104,7 +117,9 @@
       "media": "MINIKINO",
       "title": "Festival Film Jelek: Menertawakan yang Buruk, atau Merayakan Kekosongan?",
       "description": "Tulisan kritis yang membahas gagasan dan pendekatan Festival Film Jelek.",
-      "url": "https://minikino.org/articles/festival-film-jelek-menertawakan-yang-buruk-atau-merayakan-kekosongan/"
+      "url": "https://minikino.org/articles/festival-film-jelek-menertawakan-yang-buruk-atau-merayakan-kekosongan/",
+      "description_en": "A critical essay exploring the ideas and approach of Festival Film Jelek.",
+      "title_en": "Festival Film Jelek: Laughing at the Bad, or Celebrating Emptiness?"
     },
     {
       "date": "13 MEI 2026",
@@ -112,7 +127,9 @@
       "media": "VOLIX",
       "title": "Festival Film Jelek: Wadah untuk Filmmaker di Luar Standar",
       "description": "Microblog mengenai FFJ dan keberanian membuat karya yang berbeda.",
-      "url": "https://volix.co.id/microblog/festival-film-jelek-ffj-wadah-untuk-filmmaker-yang-bangga-karyanya-disebut-jelek-dan-di-luar-standar"
+      "url": "https://volix.co.id/microblog/festival-film-jelek-ffj-wadah-untuk-filmmaker-yang-bangga-karyanya-disebut-jelek-dan-di-luar-standar",
+      "description_en": "A microblog about FFJ and the courage to make unconventional work.",
+      "title_en": "Festival Film Jelek: A Space for Filmmakers Outside the Mainstream"
     },
     {
       "date": "30 JUL 2026",
@@ -120,7 +137,9 @@
       "media": "RRI",
       "title": "Festival Film Jelek Bertamasya Bawa Sinema Alternatif ke Bandung",
       "description": "Liputan perjalanan program FFJ Bertamasya ke Bandung.",
-      "url": "https://rri.co.id/bandung/hiburan/2611850/festival-film-jelek-bertamasya-bawa-sinema-alternatif-ke-bandung"
+      "url": "https://rri.co.id/bandung/hiburan/2611850/festival-film-jelek-bertamasya-bawa-sinema-alternatif-ke-bandung",
+      "description_en": "Coverage of the FFJ Bertamasya program in Bandung.",
+      "title_en": "Festival Film Jelek Bertamasya Brings Alternative Cinema to Bandung"
     },
     {
       "date": "9 OKT 2026",
@@ -128,7 +147,9 @@
       "media": "ARAHMATA",
       "title": "Festival Film Jelek: Ruang Kreatif Bebas Gagal",
       "description": "Artikel mengenai kebebasan bereksperimen dan ruang untuk kegagalan dalam berkarya.",
-      "url": "https://arahmata.co.id/id/artikel/festival-film-jelek-ruang-kreatif-bebas-gagal"
+      "url": "https://arahmata.co.id/id/artikel/festival-film-jelek-ruang-kreatif-bebas-gagal",
+      "description_en": "An article about freedom to experiment and space to fail in creative work.",
+      "title_en": "Festival Film Jelek: A Creative Space Free to Fail"
     },
     {
       "date": "TANGGAL BELUM DIKONFIRMASI",
@@ -136,7 +157,9 @@
       "media": "KOMPAS.ID",
       "title": "Film Jelek Juga Bisa Bersinar",
       "description": "Liputan mengenai Festival Film Jelek.",
-      "url": "https://www.kompas.id/artikel/film-jelek-juga-bisa-bersinar"
+      "url": "https://www.kompas.id/artikel/film-jelek-juga-bisa-bersinar",
+      "description_en": "Coverage of Festival Film Jelek.",
+      "title_en": "Bad Films Can Shine Too"
     },
     {
       "date": "TANGGAL BELUM DIKONFIRMASI",
@@ -144,7 +167,9 @@
       "media": "TEMPO",
       "title": "Glitchman dan Festival Film Jelek di Utan Kayu",
       "description": "Artikel mengenai Glitchman dan Festival Film Jelek.",
-      "url": "https://www.tempo.co/teroka/glitchman-festival-film-jelek-utan-kayu-2133084"
+      "url": "https://www.tempo.co/teroka/glitchman-festival-film-jelek-utan-kayu-2133084",
+      "description_en": "An article about Glitchman and Festival Film Jelek.",
+      "title_en": "Glitchman and Festival Film Jelek at Utan Kayu"
     },
     {
       "date": "TANGGAL BELUM DIKONFIRMASI",
@@ -152,8 +177,11 @@
       "media": "KOMPAS ADVERTORIAL",
       "title": "Festival Film Jelek Bertamasya Membawa Film Gagal Menemui Penonton",
       "description": "Artikel mengenai perjalanan FFJ Bertamasya.",
-      "url": "https://adv.kompas.id/baca/festival-film-jelek-bertamasya-membawa-film-gagal-menemui-penonton/"
+      "url": "https://adv.kompas.id/baca/festival-film-jelek-bertamasya-membawa-film-gagal-menemui-penonton/",
+      "description_en": "An article about the FFJ Bertamasya journey.",
+      "title_en": "Festival Film Jelek Bertamasya Brings Failed Films to Audiences"
     }
   ],
-  "heroImage": ""
+  "heroImage": "",
+  "locationStatus_en": "DETAILS TO FOLLOW"
 }
