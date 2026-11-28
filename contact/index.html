@@ -1,5 +1,17 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#171414" name="theme-color"/><meta content="Festival Film Jelek — berani berkarya tanpa takut jelek." name="description"/><title>Contact — Festival Film Jelek</title><link href="/assets/favicon.png" rel="icon"/><link href="/assets/favicon.png" rel="apple-touch-icon"/><meta content="website" property="og:type"/><meta content="Festival Film Jelek" property="og:site_name"/><meta content="Contact — Festival Film Jelek" property="og:title"/><meta content="https://festivalfilmjelek.com/assets/ffj-thumbnail.jpg" property="og:image"/><link href="/styles.css?v=11" rel="stylesheet"/></head><body><div aria-label="Loading Festival Film Jelek" class="ffj-loader" id="ffj-loader" role="status">
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#171414" name="theme-color"/><meta content="Festival Film Jelek — berani berkarya tanpa takut jelek." name="description"/><title>Contact — Festival Film Jelek</title><link href="/assets/favicon.png" rel="icon"/><link href="/assets/favicon.png" rel="apple-touch-icon"/><meta content="website" property="og:type"/><meta content="Festival Film Jelek" property="og:site_name"/><meta content="Contact — Festival Film Jelek" property="og:title"/><meta content="https://festivalfilmjelek.com/assets/ffj-thumbnail.jpg" property="og:image"/><link href="/styles.css?v=11" rel="stylesheet"/><style>
+/* Contact page only: compact channel cards */
+.ffj-contact-channels { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:28px 0 40px; }
+.ffj-contact-card { display:flex; align-items:center; gap:16px; min-width:0; padding:24px; border:2px solid currentColor; color:var(--black); text-decoration:none; transition:background .2s,color .2s; }
+.ffj-contact-card:hover, .ffj-contact-card:focus-visible { background:var(--black); color:var(--pink); }
+.ffj-contact-icon { display:flex; align-items:center; justify-content:center; width:48px; height:48px; flex:0 0 48px; }
+.ffj-contact-icon svg { display:block; width:48px; height:48px; max-width:100%; max-height:100%; }
+.ffj-contact-info { display:flex; flex-direction:column; gap:6px; flex:1; min-width:0; }
+.ffj-contact-label { font-size:12px; font-weight:800; letter-spacing:.06em; }
+.ffj-contact-value { font-size:clamp(14px,1.4vw,20px); font-weight:700; overflow-wrap:anywhere; }
+.ffj-contact-arrow { font-size:24px; flex-shrink:0; }
+@media(max-width:760px) { .ffj-contact-channels { grid-template-columns:1fr; } .ffj-contact-card { padding:16px; gap:12px; } }
+</style></head><body><div aria-label="Loading Festival Film Jelek" class="ffj-loader" id="ffj-loader" role="status">
 <div class="ffj-loader-screen">
 <div class="ffj-loader-top">
 <span>FFJ.EXE</span>
@@ -28,21 +40,19 @@
 </div>
 </div><header class="nav"><a class="brand" href="/"><img alt="Festival Film Jelek" src="/assets/ffj-logo.png"/></a><button aria-expanded="false" aria-label="Buka menu" class="menu" id="menu">☰</button><nav id="links"><a data-i="navAbout" href="/about/">Tentang</a><a data-i="navProgram" href="/program/">Program</a><a href="/films/">Films</a><a data-i="navSubmit" href="/submission/">Submission</a><a data-i="navArchive" href="/archive/">Arsip</a><a data-i="navNews" href="/news/">Kabar</a><a href="/press/">Press</a><a data-i="navContact" href="/contact/">Kontak</a><button aria-label="Ganti bahasa" id="lang">EN / ID</button></nav></header><main><div class="page-intro"><span class="kicker">08 / SAY HELLO</span><h1>CONTACT.</h1><p data-en="Get in touch with Festival Film Jelek." data-id="Hubungi Festival Film Jelek.">Hubungi Festival Film Jelek.</p></div><section class="section contact" id="contact">
 <span class="kicker">06 / SAY HELLO</span>
-<h2 data-i="contactTitle">
-    MAU BIKIN<br/>RIBUT?
-  </h2>
+<h2 data-id="MARI TERHUBUNG." data-en="LET’S CONNECT.">MARI TERHUBUNG.</h2>
 <p data-i="contactIntro">
     Untuk kolaborasi, media, dan pertanyaan seputar festival:
   </p>
 <!-- CONTACT CHANNELS -->
 <div aria-label="Kontak Festival Film Jelek" class="ffj-contact-channels">
 <a aria-label="Kirim email ke Festival Film Jelek" class="ffj-contact-card" href="mailto:festivalfilmjelek@gmail.com">
-<span aria-hidden="true" class="ffj-contact-icon ffj-contact-icon-email"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m2 6 10 7 10-7"></path></svg></span>
+<span aria-hidden="true" class="ffj-contact-icon ffj-contact-icon-email"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="48" height="48"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m2 6 10 7 10-7"></path></svg></span>
 <span class="ffj-contact-info"><span class="ffj-contact-label">EMAIL US</span><span class="ffj-contact-value">festivalfilmjelek@gmail.com</span></span>
 <span aria-hidden="true" class="ffj-contact-arrow">↗</span>
 </a>
 <a aria-label="Buka Instagram Festival Film Jelek" class="ffj-contact-card" href="https://www.instagram.com/festivalfilmjelek/" rel="noopener noreferrer" target="_blank">
-<span aria-hidden="true" class="ffj-contact-icon ffj-contact-icon-instagram"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></span>
+<span aria-hidden="true" class="ffj-contact-icon ffj-contact-icon-instagram"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="48" height="48"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></span>
 <span class="ffj-contact-info"><span class="ffj-contact-label">FOLLOW OUR CHAOS</span><span class="ffj-contact-value">@festivalfilmjelek</span></span>
 <span aria-hidden="true" class="ffj-contact-arrow">↗</span>
 </a>
